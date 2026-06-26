@@ -19,6 +19,12 @@ NewsSphere AI is a modern, fully interactive static web simulation for an AI-pow
 
 Open `index.html` in a browser, or serve the folder with any static web server.
 
+## File Structure
+
+- `index.html` - page markup and app layout
+- `styles.css` - custom glassmorphism styling, animations, responsive refinements
+- `script.js` - dummy news data, filtering, AI simulation, chatbot, counters, admin actions, and charts
+
 ## Deploy With GitHub Pages
 
 1. Push this repository to GitHub.
@@ -27,4 +33,3 @@ Open `index.html` in a browser, or serve the folder with any static web server.
 4. Set **Source** to **Deploy from a branch**.
 5. Choose the `main` branch and `/root`.
 6. Save. GitHub will publish the site after the Pages build completes.
-
